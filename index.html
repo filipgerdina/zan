@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="sl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fafaf8">
+  <title>Žan Šoštar — Nepremičnine in marketing</title>
+  <meta name="description" content="Žan Šoštar, nepremičninski asistent pri RE/MAX. Nepremičnine in marketing. Shrani stik v telefon.">
+  <link rel="icon" type="image/svg+xml" href="./assets/znak.svg">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./card.js"></script>
+</head>
+<body>
+  <svg width="0" height="0" class="definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <symbol id="gift" viewBox="0 0 24 24">
+        <rect x="2.5" y="8" width="19" height="4.3" rx="1"/><path d="M4.5 12.5v7.4a1.5 1.5 0 0 0 1.5 1.5h12a1.5 1.5 0 0 0 1.5-1.5v-7.4M12 21V8C9.4-1.7 1.2 3.8 7.2 8H12c2.6-9.7 10.8-4.2 4.8 0"/>
+      </symbol>
+      <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12m0-12L6 18"/></symbol>
+
+      <!-- Obrez v koordinatah izvirnega portreta (240 × 320). -->
+      <clipPath id="silhouette" clipPathUnits="objectBoundingBox">
+        <path transform="scale(.004166667 .003125)" d="M86 46Q85 38 94 29Q105 16 121 18Q135 18 146 32Q153 40 149 53L148 63Q153 60 152 68Q150 82 145 85L142 97Q141 105 152 115L165 121Q171 121 177 125L189 128L189 130Q209 144 211 163L215 183C218 195 228 198 227 222Q227 258 211 261H187L189 274Q180 286 188 298L202 320H58Q56 314 61 302Q63 298 59 288L60 280C48 274 42 264 37 248C27 215 36 198 35.5 173Q35 143 55 130L82 117Q98 109 99 97L95 85Q88 85 86 72Q84 65 90 66Z"/>
+      </clipPath>
+    </defs>
+  </svg>
+
+  <div class="rain" aria-hidden="true">
+    <i style="--x: 12%; --delay: .18s; --time: 2.45s"></i>
+    <i style="--x: 19%; --delay: .73s; --time: 2.1s; --sway: .55em"></i>
+    <i style="--x: 36%; --delay: .04s; --time: 1.45s; --fall: 54vh"></i>
+    <i style="--x: 49%; --delay: .54s; --time: 1.35s; --fall: 51vh"></i>
+    <i style="--x: 66%; --delay: .26s; --time: 1.6s; --fall: 53vh"></i>
+    <i style="--x: 81%; --delay: .06s; --time: 2.35s"></i>
+    <i style="--x: 88%; --delay: .58s; --time: 2.25s"></i>
+    <i style="--x: 11%; --delay: 1.05s; --time: 1.95s"></i>
+    <i style="--x: 84%; --delay: 1.12s; --time: 2s; --sway: -.55em"></i>
+  </div>
+
+  <main>
+    <div class="art">
+      <div class="drawing" aria-hidden="true"></div>
+      <div class="photo">
+        <div class="disc"></div>
+        <span class="cash fun-only" aria-hidden="true">$$$</span>
+        <div class="crop">
+          <div class="subject">
+            <img src="./assets/zan.png" width="240" height="320" alt="Žan Šoštar" fetchpriority="high">
+            <svg class="shades fun-only" viewBox="0 0 66 17" aria-hidden="true">
+              <path id="frames" d="M0 0h66v5h-3v4h-3v4h-3v3H42v-3h-3V9h-3V6h-6v3h-3v4h-3v3H9v-3H6V9H3V5H0Z"/>
+              <path fill="white" d="M6 3h3v3H6zm3 3h3v3H9zm3 3h3v3h-3zm0-6h3v3h-3zm3 3h3v3h-3zm24-3h3v3h-3zm3 3h3v3h-3zm3 3h3v3h-3zm0-6h3v3h-3zm3 3h3v3h-3z"/>
+              <defs>
+                <clipPath id="lenses"><use href="#frames"/></clipPath>
+              </defs>
+              <g clip-path="url(#lenses)">
+                <path class="glint" fill="white" d="M-25 16-16 0h7l-9 16zm11 0L-5 0h3l-9 16z"/>
+              </g>
+            </svg>
+            <svg class="tie fun-only" viewBox="0 0 36 80" aria-hidden="true">
+              <defs>
+                <pattern id="stripes" width="18" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(-32)">
+                  <rect width="18" height="22" fill="#ffe35a"/>
+                  <path fill="#16171c" d="M0 5h18v5H0zM0 12h18v1.5H0z"/>
+                </pattern>
+              </defs>
+              <path d="M11 16h12l11 62-31-4z" fill="url(#stripes)" stroke="#101016" stroke-width="2"/>
+              <path d="M11 17h4L9 74l-5-.5z" fill="#fff" opacity=".34"/>
+              <path d="m18 4 9-4 3 6-7 12H11L5 6l3-6z" fill="#ffe35a" stroke="#101016" stroke-width="2.2" stroke-linejoin="round"/>
+              <path fill="#e69c1b" d="m28 6-6 11h-9l9-4z"/>
+            </svg>
+          </div>
+        </div>
+        <img class="signature pro-only" src="./assets/podpis.svg" alt="" width="318" height="120">
+        <button type="button" class="stamp fun-only" aria-haspopup="dialog" aria-label="Prodano! Odpri božično voščilo">Prodano!</button>
+      </div>
+    </div>
+
+    <h1><span class="pro-only">Žan Šoštar</span><span class="fun-only">ŽanGPT</span><span class="dot">.</span></h1>
+    <p class="specialties">
+      Nepremičnine
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0Q11 9 20 10Q11 11 10 20Q9 11 0 10Q9 9 10 0"/></svg>
+      Marketing
+    </p>
+    <a class="save" href="./zan-sostar.vcf" download="Zan-Sostar.vcf" type="text/vcard">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="9" cy="7" r="4"/>
+        <path d="M1.8 21v-1.8a5 5 0 0 1 5-5h4.4a5 5 0 0 1 5 5V21M19 7v7m-3.5-3.5h7"/>
+      </svg>
+      Shrani stik
+    </a>
+  </main>
+
+  <dialog id="present" aria-labelledby="wish">
+    <form method="dialog"><button class="close" aria-label="Zapri"><svg class="icon"><use href="#close"/></svg></button></form>
+    <svg class="icon" aria-hidden="true"><use href="#gift"/></svg>
+    <h2 id="wish">Vesel božič, Žan!</h2>
+    <p>Letos ti podarjam nekaj kvadratnih centimetrov. Brez hipoteke, z odlično povezavo.</p>
+    <p>Naj ti ta kartica odpre čim več vrat!</p>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 630" fill="none">
+  <defs>
+    <linearGradient id="wash">
+      <stop stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".23" stop-color="#fff"/>
+      <stop offset=".84" stop-color="#fff"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="fade"><rect width="1020" height="630" fill="url(#wash)"/></mask>
+    <pattern id="slats" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path d="M1 0V6" stroke="#859cca" stroke-width=".75"/>
+    </pattern>
+    <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <path d="M0 0V5" stroke="#859cca" stroke-width="1"/>
+    </pattern>
+    <path id="cross" d="M-5 0H5M0-5V5"/>
+  </defs>
+  <g mask="url(#fade)" stroke="#8197be" stroke-width="1.15" stroke-linejoin="round" opacity=".58">
+    <!-- Construction guides -->
+    <g stroke-width=".7">
+      <path d="M76 394 949 54M463 84l549 205M778 43v536M827 124v447M661 41v507M17 511h981M12 534h988M80 277l904 103M198 124v441M136 259v288M552 138h412M14 320h278"/>
+      <path d="M28 461l944-60M45 232h902M743 56v526M162 176v342M30 360h850M79 487h941" stroke-dasharray="6 6"/>
+      <path d="m698 143 7-10m69 10 8-10m41 10 8-10M132 324l8-8m54 8 8-8"/>
+    </g>
+    <g stroke-width="1.2">
+      <use href="#cross" x="198" y="232"/><use href="#cross" x="136" y="360"/>
+      <use href="#cross" x="778" y="54"/><use href="#cross" x="827" y="487"/>
+      <use href="#cross" x="743" y="534"/><use href="#cross" x="661" y="138"/>
+    </g>
+    <!-- Flat roof and upper floor -->
+    <path d="M280 304 778 111 1026 224M280 330 778 153 1026 253M282 335 778 159 1020 256M778 111v48" stroke-width="1.8"/>
+    <path d="M282 335 778 159 1020 256 990 265 776 185 322 344Z" fill="url(#hatch)" stroke-width=".6"/>
+    <path d="M661 225 776 185 976 260M743 197v124M751 194v128M720 205v119M711 208v117M776 185v132M785 188v132M827 204v127M834 207v125M897 230v116M902 232v116M947 247v109M773 309l213 43"/>
+    <path d="M784 189 827 205V322L784 314Z" fill="url(#slats)"/>
+    <path d="M667 335 778 315 1020 361M643 383 778 365 1020 399M655 390 778 373 1020 406M778 315v58" stroke-width="1.9"/>
+    <path d="M660 389 778 373 1020 406 996 418 778 403 663 413Z" fill="url(#hatch)" stroke-width=".6"/>
+    <path d="M659 275 778 246 1020 317M659 281 778 252 1020 322M709 266v60M778 246v69M854 269v60M921 288v54M976 304v48"/>
+    <path d="M778 403v124M786 404v123M752 406v120M745 406v120M707 410v114M865 410v114M873 410v114M940 414v107M948 414v107M679 524l99 3 217-6M654 483l124 8 240-4"/>
+    <path d="M707 410 746 406V523L707 521Z" fill="url(#slats)"/>
+    <!-- Garden level -->
+    <path d="M0 386 198 320l152 33M0 419l198-56 127 23M198 320v43M0 425l198-56 137 23M25 526l173-6 114 4M25 534l173-4 114 4" stroke-width="1.6"/>
+    <path d="M0 425 198 369 317 386 300 397 198 384 0 437Z" fill="url(#hatch)" stroke-width=".65"/>
+    <path d="M100 412v108M106 411v109M136 401v118M142 399v120M174 390v129M180 389v130M198 384v136M205 385v135M34 478l164-16 109 4M25 499l173-10 118 3"/>
+    <path d="M205 385 246 391V520H205Z" fill="url(#slats)"/>
+    <path stroke-width=".65" d="M5 549l252-14M60 559l173-23m430 5h336M695 550h247M699 516l294-3"/>
+  </g>
+</svg>
