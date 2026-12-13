@@ -17,6 +17,6 @@ GitHub Pages objavi vsebino korenske mape veje `main`. Stran je statična in ne 
 ## Podrobnosti
 
 - V različici `#joke` bankovci padajo le ob odprtju. Odsev na očalih in tresljaj nalepke se občasno ponovita. Če ima telefon vklopljeno zmanjšano gibanje, se animacije izklopijo.
-- Gumb **Shrani stik** prenese vCard z imenom, telefonom, nazivom, podjetjem in fotografijo. Shranjevanje potrdiš v telefonu.
-- Če spremeniš številko, jo posodobi v `zan-sostar.vcf`. Če zamenjaš portret, prilagodi tudi obrez `silhouette` ter položaj očal in kravate. Datoteka vCard vsebuje ločeno kopijo fotografije.
+- Gumb **Shrani stik** prenese vCard samo z imenom, priimkom in telefonsko številko. Shranjevanje potrdiš v telefonu.
+- Če spremeniš številko, jo posodobi v `zan-sostar.vcf`. Če zamenjaš portret na strani, prilagodi tudi obrez `silhouette` ter položaj očal in kravate.
 - Pisava DM Sans je na voljo pod licenco [SIL OFL](assets/dm-sans-OFL.txt).
